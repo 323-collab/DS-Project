@@ -41,3 +41,4 @@ def traffic_controller():
         active = (active + 1) % 4
 
 traffic_controller()
+
